@@ -1,0 +1,10 @@
+/target/
+*.db
+*.db-shm
+*.db-wal
+oauth.json
+ytmusic_oauth.json
+ytmusic_history.json
+ytmusic_state.json
+.env
+*.jks

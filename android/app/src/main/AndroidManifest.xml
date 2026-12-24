@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.sysarchx.core">
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-sdk android:minSdkVersion="24" android:targetSdkVersion="35" />
+    <application
+        android:label="SysArchX"
+        android:icon="@mipmap/ic_launcher"
+        android:allowBackup="true"
+        android:supportsRtl="true">
+        <activity
+            android:name="android.app.NativeActivity"
+            android:label="SysArchX"
+            android:configChanges="orientation|keyboardHidden|screenSize|density"
+            android:exported="true">
+            <meta-data android:name="android.app.lib_name" android:value="sysarch_desktop" />
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>

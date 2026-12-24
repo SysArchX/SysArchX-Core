@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=SysArchX
+Comment=Centro de comando pessoal (notas, projetos, musica, assistente)
+Exec=sysarch-desktop
+Icon=sysarchx
+Terminal=false
+Categories=Utility;Development;Productivity;
+StartupWMClass=SysArchX
