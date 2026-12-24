@@ -10,7 +10,7 @@ Estrutura preparada para build Android do `sysarch-desktop` (egui/eframe).
 ## Build
 ```bash
 cd crates/sysarch-desktop
-cargo apk build --release
+cargo apk build --release --lib
 ```
 
 O `Cargo.toml` do desktop já inclui metadata `[package.metadata.android]`.
