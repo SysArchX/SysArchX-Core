@@ -20,6 +20,17 @@ impl Database {
         Self::open(path)
     }
 
+    /// Abre o banco padrão; se não for possível (ex.: Android, onde o
+    /// caminho de dados pode não ser válido), usa um banco em memória
+    /// para não crashar na inicialização do app.
+    pub fn open_default_or_memory() -> Self {
+        match Self::open_default() {
+            Ok(db) => db,
+            Err(_) => Self::open(PathBuf::from(":memory:"))
+                .expect("failed to open in-memory db"),
+        }
+    }
+
     pub fn open(path: PathBuf) -> Result<Self> {
         let conn = Connection::open(&path)
             .with_context(|| format!("failed to open db at {}", path.display()))?;

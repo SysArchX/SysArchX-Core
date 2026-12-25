@@ -134,7 +134,7 @@ enum ChatEvent { Token(String), Done(String), Error(String) }
 
 impl SysArchXApp {
     pub fn new(_cc: &eframe::CreationContext<'_>) -> Self {
-        let db = Arc::new(Database::open_default().expect("db"));
+        let db = Arc::new(Database::open_default_or_memory());
         let profile = db.get_profile().unwrap_or_default();
         let theme_id = ThemeId::from_key(&profile.selected_theme);
         let def = all_themes().into_iter().find(|t| t.id == theme_id).unwrap_or_else(|| all_themes()[0].clone());
